@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+title: "Projeto Ômega — Central Scientific Hub & Official 16-DOI CERN/Zenodo Registry"
+message: "If you reference the Project Omega research program or catalog, please cite this hub and the relevant CERN/Zenodo DOI(s)."
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-04"
+url: "https://magnum013.github.io/omega-core/"
+repository-code: "https://github.com/magnum013/omega-core"
+authors:
+  - family-names: Fernandes
+    given-names: Luan Borges
+    email: somos.omega12@gmail.com
+    affiliation: "Ocean Systems Research Division / Projeto Ômega, Guarulhos, SP, Brazil"
+license: CC-BY-4.0
+keywords:
+  - Project Omega
+  - Optimal Transport
+  - Wasserstein Distance
+  - Analytic Number Theory
+  - Non-Markovian Dynamics
+  - Enriched State Spaces
+  - SPARC Galaxies
+  - Quantum Foundations
+  - Pre-Registered Falsification
+  - Zenodo Open Science
+references:
+  - type: report
+    title: "Enriched State Spaces with Horizon Memory (v2.0)"
+    authors:
+      - family-names: Fernandes
+        given-names: Luan Borges
+    year: 2026
+    doi: "10.5281/zenodo.24798749"
+  - type: article
+    title: "Pre-Registered Falsification and Structural Obstructions in the Optimal Transport-Bernoulli-Zeta Bridge"
+    authors:
+      - family-names: Fernandes
+        given-names: Luan Borges
+    year: 2026
+    doi: "10.5281/zenodo.24805677"
+  - type: report
+    title: "The Harmonic Tidal Damper (Geometric Inertial Mask) v3.5"
+    authors:
+      - family-names: Fernandes
+        given-names: Luan Borges
+    year: 2026
+    doi: "10.5281/zenodo.23993958"
+  - type: software
+    title: "Replication Package & Bayesian Selection for SPARC Galaxies"
+    authors:
+      - family-names: Fernandes
+        given-names: Luan Borges
+    year: 2026
+    doi: "10.5281/zenodo.22727763"

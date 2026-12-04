@@ -1,0 +1,308 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DataCatalog",
+  "name": "Projeto Ômega — Official CERN/Zenodo Scientific Archive (16 DOIs)",
+  "description": "Canonical machine-readable index of the 16 CERN/Zenodo permanent DOIs, 4 Concept/Software anchors, and curated GitHub repositories of Project Omega (Ocean Systems Research Division).",
+  "url": "https://magnum013.github.io/omega-core/",
+  "dateModified": "2026-12-04",
+  "creator": {
+    "@type": "Person",
+    "name": "Luan Borges Fernandes",
+    "email": "somos.omega12@gmail.com",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Ocean Systems Research Division / Projeto Ômega",
+      "address": "Guarulhos, SP, Brazil"
+    }
+  },
+  "repositories": [
+    {
+      "id": "omega-core",
+      "name": "omega-core",
+      "url": "https://github.com/magnum013/omega-core",
+      "pages_url": "https://magnum013.github.io/omega-core/",
+      "status": "published",
+      "role": "Central Portal, 16-DOI Registry & GitHub Pages"
+    },
+    {
+      "id": "omega-enriched-state-spaces",
+      "name": "omega-enriched-state-spaces",
+      "url": "https://github.com/magnum013/omega-enriched-state-spaces",
+      "status": "published",
+      "license": "CC-BY-NC-ND-4.0",
+      "dois": [3, 15],
+      "role": "Enriched State Spaces E = M x P2(X), W2 PDE Ablation, Covariant Schwarzschild v2 & AIDH Provenance"
+    },
+    {
+      "id": "omega-w2-zeta-bridge",
+      "name": "omega-w2-zeta-bridge",
+      "url": "https://github.com/magnum013/omega-w2-zeta-bridge",
+      "status": "published",
+      "license": "CC-BY-4.0",
+      "dois": [4, 13, 14, 16],
+      "role": "Modular Rotation Algebra, W1 Benford/Wintner-PNT, Orthogonal Separation & Pre-Registered Falsification (Phases I-IV)"
+    },
+    {
+      "id": "omega-gravity-and-cosmology",
+      "name": "omega-gravity-and-cosmology",
+      "url": "https://github.com/magnum013/omega-gravity-and-cosmology",
+      "status": "published",
+      "license": "CC-BY-4.0",
+      "dois": [1, 5, 10, 11, 12],
+      "role": "SPARC 153-Galaxy Bayesian Selection, a0=cH0 Horizon Derivation, 3+1 ADM Dirac, Quantum Clock Wilson Loop & Inertial Mask v3.5"
+    },
+    {
+      "id": "omega-causal-foundations",
+      "name": "omega-causal-foundations",
+      "url": "https://github.com/magnum013/omega-causal-foundations",
+      "status": "published",
+      "license": "CC-BY-4.0",
+      "dois": [7, 8, 9],
+      "role": "Omega-M.2 Causality, Dimensional Genesis Theorem & Double-Slit Causal Bridge Operator"
+    },
+    {
+      "id": "omega-industrial-benchmarks",
+      "name": "omega-industrial-benchmarks",
+      "url": "https://github.com/magnum013/omega-industrial-benchmarks",
+      "status": "published",
+      "license": "CC-BY-4.0",
+      "dois": [6],
+      "role": "Silent Bell Industrial Diagnostics, Clean-Room TSPLIB Deterministic Benchmarks & Black-Box Crypto Audit Demo"
+    }
+  ],
+  "concept_anchors": [
+    {
+      "name": "Concept DOI — Framework Omega-M.2 & Causality",
+      "doi": "10.5281/zenodo.21709145",
+      "url": "https://doi.org/10.5281/zenodo.21709145"
+    },
+    {
+      "name": "Concept DOI — Modular Algebra & Double-Slit Bridge Operator",
+      "doi": "10.5281/zenodo.21728897",
+      "url": "https://doi.org/10.5281/zenodo.21728897"
+    },
+    {
+      "name": "Concept DOI — Bridge Operator & Relational Quantum Clock",
+      "doi": "10.5281/zenodo.23019171",
+      "url": "https://doi.org/10.5281/zenodo.23019171"
+    },
+    {
+      "name": "Software Core — Unified Gravity Framework (v2.1)",
+      "doi": "10.5281/zenodo.22695598",
+      "url": "https://doi.org/10.5281/zenodo.22695598"
+    }
+  ],
+  "records": [
+    {
+      "index": 1,
+      "doi": "10.5281/zenodo.23993958",
+      "concept_doi": "10.5281/zenodo.22758654",
+      "url": "https://doi.org/10.5281/zenodo.23993958",
+      "date": "2026-11-10",
+      "version": "v3.5 / v14",
+      "type": "Preprint / Monograph",
+      "license": "CC-BY-4.0",
+      "domain": "Gravity & Optimal Transport",
+      "repository": "omega-gravity-and-cosmology",
+      "title": "The Harmonic Tidal Damper (Geometric Inertial Mask): Divisor Measure Convergence to Benford, Exact W1 Transport Bounds, and an Effective Disformal Boundary Field Theory (v3.5)",
+      "summary": "Exact W1 Benford bounds, Dirichlet-kernel spectral identity, Arb-certified Wintner-PNT divergence, 42-HCN scaling (R^2=0.9629), Theorem D.3 null controls, and demarcated effective disformal boundary field theory obeying F=ma and WEC/NEC >= 0."
+    },
+    {
+      "index": 2,
+      "doi": "10.5281/zenodo.22859271",
+      "url": "https://doi.org/10.5281/zenodo.22859271",
+      "date": "2026-09-20",
+      "version": "v2",
+      "type": "Project milestone",
+      "license": "CC-BY-4.0",
+      "domain": "Natural Philosophy & Ontology",
+      "repository": null,
+      "title": "The Canonical Dodecahedron of Natural Philosophy & Ontology: Foundational Theorems, AIDH Semigroups, and Living Reality",
+      "summary": "Monographic public priority register consolidating the 12 Canonical Theorems, non-Markovian memory in AIDH semigroups, and structural manifestation dynamics."
+    },
+    {
+      "index": 3,
+      "doi": "10.5281/zenodo.22802518",
+      "url": "https://doi.org/10.5281/zenodo.22802518",
+      "date": "2026-09-16",
+      "version": "v1",
+      "type": "Preprint",
+      "license": "CC-BY-4.0",
+      "domain": "Enriched State Spaces",
+      "repository": "omega-enriched-state-spaces",
+      "title": "AIDH — Foundations of Harmonic Inflection and Unfolding Algebra: Discrete State Spaces and History Monoids",
+      "summary": "Discrete provenance algebra over enriched vertices v=(n, C(n), H, t, grad), Non-Inverse Mirror Theorem, and relational time emergence t=|H|."
+    },
+    {
+      "index": 4,
+      "doi": "10.5281/zenodo.22779943",
+      "url": "https://doi.org/10.5281/zenodo.22779943",
+      "date": "2026-09-15",
+      "version": "v4",
+      "type": "Journal article",
+      "license": "CC-BY-4.0",
+      "domain": "Analytic Number Theory",
+      "repository": "omega-w2-zeta-bridge",
+      "title": "A Log-Binary Modular Rotation Algebra: Exact Theorems on Divisor Structure, Base Independence, and Convergence",
+      "summary": "Five exact theorems on divisor projection into [1, b), closed-form W1 for n_eff=2 (error <= 2.78e-17), sharpness counterexample, and Benford convergence."
+    },
+    {
+      "index": 5,
+      "doi": "10.5281/zenodo.22760809",
+      "url": "https://doi.org/10.5281/zenodo.22760809",
+      "date": "2026-09-15",
+      "version": "v4",
+      "type": "Patent / Monograph",
+      "license": "CC-BY-4.0",
+      "domain": "Gravity & Cosmology",
+      "repository": "omega-gravity-and-cosmology",
+      "title": "The Unified Topological Framework of Project Omega: 3+1 Hamiltonian Dirac Constraints and Chiral Generations",
+      "summary": "ADM 3+1 Hamiltonian formulation on M4 x S1, ghost-free Poisson constraint, Index(D)=3 chiral generations, CKM unitarity (2.22e-16), and unique convex vacuum."
+    },
+    {
+      "index": 6,
+      "doi": "10.5281/zenodo.22729019",
+      "url": "https://doi.org/10.5281/zenodo.22729019",
+      "date": "2026-09-12",
+      "version": "v4",
+      "type": "Working paper",
+      "license": "CC-BY-4.0",
+      "domain": "Industrial Diagnostics",
+      "repository": "omega-industrial-benchmarks",
+      "title": "The Silent Bell Framework: A Diagnostic Architecture for Causal Invisibility in Oscillatory Systems",
+      "summary": "Tripartite physical anomaly taxonomy (Types I-III) achieving 93.3% +/- 8.2% 5-fold CV accuracy on oscillatory conveyor-belt diagnostics."
+    },
+    {
+      "index": 7,
+      "doi": "10.5281/zenodo.22728818",
+      "url": "https://doi.org/10.5281/zenodo.22728818",
+      "date": "2026-09-12",
+      "version": "v4",
+      "type": "Proposal",
+      "license": "CC-BY-4.0",
+      "domain": "Causal Foundations",
+      "repository": "omega-causal-foundations",
+      "title": "Omega-M.2 — Beyond Einsteinian Causality: A Structural Framework for Manifestation as Geometry of Accessible Futures",
+      "summary": "Structural metric ds_F^2 and causal fidelity functional F_F(A,B) = exp(-d_F^2(A,B)) completing the 9/9 structural correspondence of Omega-M.2."
+    },
+    {
+      "index": 8,
+      "doi": "10.5281/zenodo.22728662",
+      "url": "https://doi.org/10.5281/zenodo.22728662",
+      "date": "2026-09-12",
+      "version": "v4",
+      "type": "Working paper",
+      "license": "CC-BY-4.0",
+      "domain": "Causal Foundations",
+      "repository": "omega-causal-foundations",
+      "title": "The Dimensional Genesis Theorem: From Adimensional Causal Structure to Physical Reality",
+      "summary": "Buckingham Pi derivation of action scaling via hbar_Omega and exact recovery of Planck's constant hbar in the zero-memory limit."
+    },
+    {
+      "index": 9,
+      "doi": "10.5281/zenodo.22728568",
+      "url": "https://doi.org/10.5281/zenodo.22728568",
+      "date": "2026-09-12",
+      "version": "v11",
+      "type": "Journal article",
+      "license": "CC-BY-4.0",
+      "domain": "Causal Foundations",
+      "repository": "omega-causal-foundations",
+      "title": "A Causal History-Dependent Bridge Operator for Double-Slit Interference: Exact U(1) Homomorphism and Fresnel Realization",
+      "summary": "Zero-parameter fringe spacing calibrated to Zeilinger et al. (1988) cold neutrons (0.0881% error), Sorkin parameter |kappa| = 6.22e-15 (exact Born rule), and U(1) homomorphism (error 2.48e-16)."
+    },
+    {
+      "index": 10,
+      "doi": "10.5281/zenodo.22727763",
+      "url": "https://doi.org/10.5281/zenodo.22727763",
+      "date": "2026-09-12",
+      "version": "v1",
+      "type": "Software",
+      "license": "CC-BY-4.0",
+      "domain": "Gravity & Cosmology",
+      "repository": "omega-gravity-and-cosmology",
+      "title": "Replication Package & Bayesian Selection for SPARC Galaxies: Radial Acceleration Relation vs. NFW Halos",
+      "summary": "153 SPARC galaxies (3,069 radial points), B=1000 galaxy-level bootstrap, Global Delta BIC = +223.84 to +976.91, and NFW parameter boundary diagnostics."
+    },
+    {
+      "index": 11,
+      "doi": "10.5281/zenodo.22698535",
+      "url": "https://doi.org/10.5281/zenodo.22698535",
+      "date": "2026-09-10",
+      "version": "v4.1",
+      "type": "Preprint",
+      "license": "CC-BY-4.0",
+      "domain": "Gravity & Cosmology",
+      "repository": "omega-gravity-and-cosmology",
+      "title": "First-Principles Variational Derivation of the Critical Acceleration Scale a0 = cH0 from Horizon Boundary",
+      "summary": "Variational derivation of a0 = lambda_F c H0 via Barrabes-Israel-Poisson null junction conditions, paired with high-z ALMA/JWST and RSD f*sigma_8 checks."
+    },
+    {
+      "index": 12,
+      "doi": "10.5281/zenodo.23019172",
+      "url": "https://doi.org/10.5281/zenodo.23019172",
+      "date": "2026-09-28",
+      "version": "v1",
+      "type": "Preprint / Monograph",
+      "license": "CC-BY-4.0",
+      "domain": "Gravity & Cosmology",
+      "repository": "omega-gravity-and-cosmology",
+      "title": "The Bridge Operator as an Open Relational Quantum Clock and Cosmological Wilson Loop",
+      "summary": "Universal kinematic constant hbar_Omega = c^2 H0, secular orbital holonomy shift -(pi/c)^2, and exact Wilson loop prefactor a_* = c H0 / (2 pi)."
+    },
+    {
+      "index": 13,
+      "doi": "10.5281/zenodo.24118584",
+      "concept_doi": "10.5281/zenodo.24118583",
+      "url": "https://doi.org/10.5281/zenodo.24118584",
+      "date": "2026-11-10",
+      "version": "v1/v2",
+      "type": "Preprint",
+      "license": "CC-BY-4.0",
+      "domain": "Analytic Number Theory",
+      "repository": "omega-w2-zeta-bridge",
+      "title": "Wasserstein Distance of Divisor Measures to Benford's Law: Dirichlet-Kernel Spectral Bounds, Dyadic Counterexamples, and Wintner-PNT Divergence for Highly Composite Numbers",
+      "summary": "Arb-certified (python-flint, 458 intervals, delta >= 0.0019502) unconditional Wintner-PNT divergence K*W1 -> infinity, 71-bit dyadic counterexample, and exhaustive record census up to 200,000."
+    },
+    {
+      "index": 14,
+      "doi": "10.5281/zenodo.24559951",
+      "concept_doi": "10.5281/zenodo.24559950",
+      "url": "https://doi.org/10.5281/zenodo.24559951",
+      "date": "2026-11-26",
+      "version": "v1",
+      "type": "Journal article",
+      "license": "CC-BY-4.0",
+      "domain": "Analytic Number Theory",
+      "repository": "omega-w2-zeta-bridge",
+      "title": "Quantitative Wasserstein Scaling, Orthogonal Separation, and Global Divisor Averages on the Circle",
+      "summary": "Exponential 2^r orthogonal separation, exact E[K*W1] exponent log2(4/pi), Baker-Wustholz y-smooth contraction, bi-base (2,3) injectivity, and global averages verified to X = 2e6."
+    },
+    {
+      "index": 15,
+      "doi": "10.5281/zenodo.24798749",
+      "url": "https://doi.org/10.5281/zenodo.24798749",
+      "date": "2026-12-03",
+      "version": "v2.0",
+      "type": "Report / Monograph",
+      "license": "CC-BY-NC-ND-4.0",
+      "domain": "Enriched State Spaces",
+      "repository": "omega-enriched-state-spaces",
+      "title": "Enriched State Spaces with Horizon Memory: Continuous Limit of Non-Markovian Causal Semigroups, Wasserstein-Fisher Flows, and Empirical Breakdown of Memoryless Reductions (v2.0)",
+      "summary": "Continuous limit O(ds) & O(ds^2), 8.2e5-fold W2 PDE ablation separation, Chandra 12-AGN cavity memory (p=3.37e-8), and Bianchi-projected Covariant Schwarzschild Triad v2."
+    },
+    {
+      "index": 16,
+      "doi": "10.5281/zenodo.24805677",
+      "url": "https://doi.org/10.5281/zenodo.24805677",
+      "date": "2026-12-03",
+      "version": "v1.0.0",
+      "type": "Journal article",
+      "license": "CC-BY-4.0",
+      "domain": "Analytic Number Theory",
+      "repository": "omega-w2-zeta-bridge",
+      "title": "Pre-Registered Falsification and Structural Obstructions in the Optimal Transport-Bernoulli-Zeta Bridge: Exact Identities alongside Negative Results for b2, Quartic Moments, and 1D Local Operators",
+      "summary": "SHA-256 pre-registered campaign (Phases I-IV, RA-001 to RA-015): exact Laplace-Bernoulli/zeta deconvolution (error <= 1.61e-14) alongside Beurling-Nyman plateau, CRN sensitivity to N=10^16, and 1D inverse-spectral falsification."
+    }
+  ]
+}
