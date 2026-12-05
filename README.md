@@ -11,7 +11,7 @@
 
 ---
 
-## Canonical 6-Repository Architecture (All Live)
+## Modular 6-Repository Architecture (All Live)
 
 ```mermaid
 flowchart TD

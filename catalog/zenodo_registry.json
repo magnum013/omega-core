@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "@type": "DataCatalog",
   "name": "Projeto Ômega — Official CERN/Zenodo Scientific Archive (16 DOIs)",
-  "description": "Canonical machine-readable index of the 16 CERN/Zenodo permanent DOIs, 4 Concept/Software anchors, and curated GitHub repositories of Project Omega (Ocean Systems Research Division).",
+  "description": "Structured machine-readable index of the 16 CERN/Zenodo permanent DOIs, 4 Concept/Software anchors, and curated GitHub repositories of Project Omega (Ocean Systems Research Division).",
   "url": "https://magnum013.github.io/omega-core/",
   "dateModified": "2026-12-04",
   "creator": {
