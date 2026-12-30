@@ -7,7 +7,7 @@
 
 ---
 
-## Consolidated Table of the 16 Official CERN/Zenodo DOIs
+## Consolidated Table of the 17 Official CERN/Zenodo DOIs
 
 | # | Date & Version | Permanent DOI | Type | Title | GitHub Repository |
 |---:|:---:|:---:|:---:|---|---|

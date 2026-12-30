@@ -22,7 +22,7 @@
       "url": "https://github.com/magnum013/omega-core",
       "pages_url": "https://magnum013.github.io/omega-core/",
       "status": "published",
-      "role": "Central Portal, 16-DOI Registry & GitHub Pages"
+      "role": "Central Portal, 17-DOI Registry & GitHub Pages"
     },
     {
       "id": "omega-enriched-state-spaces",
@@ -30,8 +30,8 @@
       "url": "https://github.com/magnum013/omega-enriched-state-spaces",
       "status": "published",
       "license": "CC-BY-NC-ND-4.0",
-      "dois": [3, 15],
-      "role": "Enriched State Spaces E = M x P2(X), W2 PDE Ablation, Covariant Schwarzschild v2 & AIDH Provenance"
+      "dois": [3, 15, 17],
+      "role": "Enriched State Spaces E = M x P2(X), W2 PDE Ablation, Covariant Schwarzschild v2, GKSL Quantum Kernel v2 & AIDH Provenance"
     },
     {
       "id": "omega-w2-zeta-bridge",

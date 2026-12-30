@@ -1,7 +1,7 @@
-# Projeto Ômega — Central Scientific Hub (16 Official CERN/Zenodo DOIs)
+# Projeto Ômega — Central Scientific Hub (17 Official CERN/Zenodo DOIs)
 
 [![Live Portal](https://img.shields.io/badge/Portal-GitHub%20Pages-00e5ff.svg)](https://magnum013.github.io/omega-core/)
-[![Zenodo Records](https://img.shields.io/badge/CERN%2FZenodo-16%20Official%20DOIs-blue.svg)](./catalog/INDICE_OFICIAL_ZENODO.md)
+[![Zenodo Records](https://img.shields.io/badge/CERN%2FZenodo-17%20Official%20DOIs-blue.svg)](./catalog/INDICE_OFICIAL_ZENODO.md)
 [![Registry CI](https://github.com/magnum013/omega-core/actions/workflows/ci_validate.yml/badge.svg)](https://github.com/magnum013/omega-core/actions/workflows/ci_validate.yml)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
@@ -39,7 +39,7 @@ Rather than discarding established mathematics, the program combines **Wasserste
 
 ```mermaid
 flowchart TD
-    HUB["omega-core<br/>Central Portal + 16-DOI Registry + GitHub Pages"]
+    HUB["omega-core<br/>Central Portal + 17-DOI Registry + GitHub Pages"]
     ESS["omega-enriched-state-spaces<br/>DOIs #3, #15, #17 · E = M x P2(X), Schwarzschild v2 & GKSL Kernel v2"]
     W2Z["omega-w2-zeta-bridge<br/>DOIs #4, #13, #14, #16 · ARM, W1/W2 & Falsification"]
     GRV["omega-gravity-and-cosmology<br/>DOIs #1, #5, #10, #11, #12 · SPARC, a0=cH0, Dirac, Clock"]
@@ -64,7 +64,7 @@ flowchart TD
 
 ---
 
-## Complete 16-DOI CERN/Zenodo Catalog
+## Complete 17-DOI CERN/Zenodo Catalog
 
 See [`catalog/INDICE_OFICIAL_ZENODO.md`](./catalog/INDICE_OFICIAL_ZENODO.md) for the full bibliographic index and [`catalog/zenodo_registry.json`](./catalog/zenodo_registry.json) for machine-readable Schema.org metadata.
 
