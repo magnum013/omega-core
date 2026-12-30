@@ -1,10 +1,10 @@
 {
   "@context": "https://schema.org",
   "@type": "DataCatalog",
-  "name": "Projeto Ômega — Official CERN/Zenodo Scientific Archive (16 DOIs)",
-  "description": "Structured machine-readable index of the 16 CERN/Zenodo permanent DOIs, 4 Concept/Software anchors, and curated GitHub repositories of Project Omega (Ocean Systems Research Division).",
+  "name": "Projeto Ômega — Official CERN/Zenodo Scientific Archive (17 DOIs)",
+  "description": "Structured machine-readable index of the 17 CERN/Zenodo permanent DOIs, 4 Concept/Software anchors, and curated GitHub repositories of Project Omega (Ocean Systems Research Division).",
   "url": "https://magnum013.github.io/omega-core/",
-  "dateModified": "2026-12-04",
+  "dateModified": "2026-12-30",
   "creator": {
     "@type": "Person",
     "name": "Luan Borges Fernandes",
@@ -303,6 +303,19 @@
       "repository": "omega-w2-zeta-bridge",
       "title": "Pre-Registered Falsification and Structural Obstructions in the Optimal Transport-Bernoulli-Zeta Bridge: Exact Identities alongside Negative Results for b2, Quartic Moments, and 1D Local Operators",
       "summary": "SHA-256 pre-registered campaign (Phases I-IV, RA-001 to RA-015): exact Laplace-Bernoulli/zeta deconvolution (error <= 1.61e-14) alongside Beurling-Nyman plateau, CRN sensitivity to N=10^16, and 1D inverse-spectral falsification."
+    },
+    {
+      "index": 17,
+      "doi": "10.5281/zenodo.25777842",
+      "url": "https://doi.org/10.5281/zenodo.25777842",
+      "date": "2026-12-30",
+      "version": "2.0.0",
+      "type": "Software",
+      "license": "CC-BY-NC-ND-4.0",
+      "domain": "Enriched State Spaces / Quantum Thermodynamics",
+      "repository": "omega-enriched-state-spaces",
+      "title": "Projeto Omega — Non-Markovian GKSL Quantum Feedback Kernel v2: Circular W1(S^1), Spohn NESS Entropy Production, AIDH Closed Scar Rule, and GPU L4 Scaling Benchmarks",
+      "summary": "Clean-room GKSL + repulsive memory kernel v2: circular W1(S^1), non-negative Spohn NESS rate, O(1) AIDH scar rule Delta(H)=|H|+N(H), 24/24 multi-shock wins across M in {7,11,12,13,17,24}, and GPU L4 verification (21.1%-22.4% speedup up to M=96 under lambda=3/M; 100% over 512 trajectories in M=17,24)."
     }
   ]
 }

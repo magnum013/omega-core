@@ -17,7 +17,7 @@ def main() -> None:
         data = json.load(fp)
 
     records = data.get("records", [])
-    assert len(records) == 16, f"Expected 16 Zenodo records, found {len(records)}"
+    assert len(records) == 17, f"Expected 17 Zenodo records, found {len(records)}"
 
     seen_indices = set()
     seen_dois = set()
@@ -32,7 +32,7 @@ def main() -> None:
         seen_indices.add(idx)
         seen_dois.add(doi)
 
-    assert seen_indices == set(range(1, 17)), "Record indices must be 1..16"
+    assert seen_indices == set(range(1, 18)), "Record indices must be 1..17"
 
     anchors = data.get("concept_anchors", [])
     assert len(anchors) == 4, f"Expected 4 concept/software anchors, found {len(anchors)}"

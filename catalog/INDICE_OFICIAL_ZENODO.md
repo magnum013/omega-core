@@ -1,4 +1,4 @@
-# Official CERN/Zenodo DOI Index — Project Omega (16 Permanent Records)
+# Official CERN/Zenodo DOI Index — Project Omega (17 Permanent Records)
 
 **Author:** Luan Borges Fernandes — *Ocean Systems Research Division / Projeto Ômega* (Guarulhos, SP, Brazil)  
 **Certification Date:** 2026-12-03  
@@ -27,6 +27,7 @@
 | **14** | 2026-11-26 (v1) | [`10.5281/zenodo.24559951`](https://doi.org/10.5281/zenodo.24559951) | Journal article | Quantitative Wasserstein Scaling, Orthogonal Separation, and Global Divisor Averages on the Circle | [`omega-w2-zeta-bridge`](https://github.com/magnum013/omega-w2-zeta-bridge) |
 | **15** | 2026-12-03 (v2.0) | [`10.5281/zenodo.24798749`](https://doi.org/10.5281/zenodo.24798749) | Monograph | Enriched State Spaces with Horizon Memory: Continuous Limit of Non-Markovian Causal Semigroups, Wasserstein–Fisher Flows, and Empirical Breakdown of Memoryless Reductions *(CC-BY-NC-ND-4.0)* | [`omega-enriched-state-spaces`](https://github.com/magnum013/omega-enriched-state-spaces) |
 | **16** | 2026-12-03 (v1.0.0) | [`10.5281/zenodo.24805677`](https://doi.org/10.5281/zenodo.24805677) | Journal article | Pre-Registered Falsification and Structural Obstructions in the Optimal Transport–Bernoulli–Zeta Bridge: Exact Identities alongside Negative Results for $b_2$, Quartic Moments, and 1D Local Operators | [`omega-w2-zeta-bridge`](https://github.com/magnum013/omega-w2-zeta-bridge) |
+| **17** | 2026-12-30 (v2.0.0) | [`10.5281/zenodo.25777842`](https://doi.org/10.5281/zenodo.25777842) | Software | Projeto Omega — Non-Markovian GKSL Quantum Feedback Kernel v2: Circular $W_1(\mathbb{S}^1)$, Spohn NESS Entropy Production, AIDH Closed Scar Rule, and GPU L4 Scaling Benchmarks *(CC-BY-NC-ND-4.0)* | [`omega-enriched-state-spaces`](https://github.com/magnum013/omega-enriched-state-spaces) |
 
 ---
 
